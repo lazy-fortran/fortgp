@@ -4,7 +4,7 @@ description = "Exact scalar Gaussian-process regression with joint uncertainty"
 author = "Christopher Albert"
 license = "MIT"
 [dependencies]
-fortinfer = { git = "https://github.com/lazy-fortran/fortinfer.git", rev = "abe55209bf699bb0d1b3d874dc9adf3c165e018b" }
+fortinfer = { git = "https://github.com/lazy-fortran/fortinfer.git", rev = "405df8688565b01b6ecddd7e06a9d88f2c4563dd" }
 openmp = "*"
 [fortran]
 implicit-typing = false
