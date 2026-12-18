@@ -1,7 +1,7 @@
 name = "fortgp-generate"
 version = "0.1.0"
 [dependencies]
-fortsym = { git = "https://github.com/lazy-fortran/fortsym.git", rev = "b9ea95c5a0475b016b1e149875a9bec9d8562533" }
+fortsym = { git = "https://github.com/lazy-fortran/fortsym.git", rev = "1f6786648448c2d2610b56865eb289f602037f1f" }
 [[executable]]
 name = "generate"
 source-dir = "."
