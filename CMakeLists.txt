@@ -6,7 +6,7 @@ option(FORTGP_BUILD_TESTING "Build the fortgp tests" ${PROJECT_IS_TOP_LEVEL})
 
 include(FetchContent)
 # A consumer that already has fortinfer or fortnum targets (TIAGO) keeps them.
-set(FORTGP_FORTINFER_TAG "405df8688565b01b6ecddd7e06a9d88f2c4563dd"
+set(FORTGP_FORTINFER_TAG "11e54312a24eecda37510d480e1314345af5320d"
     CACHE STRING "fortinfer commit used by fortgp")
 if(NOT TARGET fortinfer)
     FetchContent_Declare(fortinfer
